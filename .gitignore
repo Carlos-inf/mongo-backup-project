@@ -1,0 +1,16 @@
+# Archivos de Entorno y Credenciales (¡CRÍTICO!)
+.env
+*.json # Para ignorar tokens de autenticación de Google Drive (token.json)
+
+# Entornos Virtuales
+/venv
+/.venv
+
+# Archivos generados por el proyecto (Grandes, Log y Reportes)
+/backups/
+backup.log
+reporte_respaldos.csv
+
+# Archivos de Python Compilados
+__pycache__/
+*.pyc
